@@ -83,6 +83,17 @@ li {
     font-size: 9pt;
 }
 
+.client {
+    margin-left: 14px;
+    padding-left: 10px;
+    border-left: 2px solid #ddd;
+    margin-bottom: 10px;
+}
+
+.client-title {
+    font-size: 11pt;
+}
+
 .education {
     font-size: 12pt;
 }
